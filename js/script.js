@@ -171,10 +171,10 @@ function renderProjects() {
         <div class="project-tags">${p.tags.map((tg) => `<span class="tag">${tg}</span>`).join("")}</div>
         <div class="project-links">
           ${p.links ? `
-            ${p.links.github ? `<a class="project-link u-grow" href="${p.links.github}" target="_blank" rel="noopener">${ICONS.github}<span data-i18n="viewCode">GitHub</span></a>` : ""}
-            ${p.links.playstore ? `<a class="project-link project-link--play u-grow" href="${p.links.playstore}" target="_blank" rel="noopener">${ICONS.playstore}<span data-i18n="viewApp">Play Store</span></a>` : ""}
-            ${p.links.appstore ? `<a class="project-link project-link--ios u-grow" href="${p.links.appstore}" target="_blank" rel="noopener">${ICONS.appstore}<span data-i18n="viewAppStore">App Store</span></a>` : ""}
-            ${p.links.store ? `<a class="project-link u-grow" href="${p.links.store}" target="_blank" rel="noopener">${ICONS.store}<span data-i18n="viewApp">Play Store</span></a>` : ""}
+            ${p.links.github ? `<a class="project-link" href="${p.links.github}" target="_blank" rel="noopener">${ICONS.github}<span data-i18n="viewCode">GitHub</span></a>` : ""}
+            ${p.links.playstore ? `<a class="project-link project-link--play" href="${p.links.playstore}" target="_blank" rel="noopener">${ICONS.playstore}<span data-i18n="viewApp">Play Store</span></a>` : ""}
+            ${p.links.appstore ? `<a class="project-link project-link--ios" href="${p.links.appstore}" target="_blank" rel="noopener">${ICONS.appstore}<span data-i18n="viewAppStore">App Store</span></a>` : ""}
+            ${p.links.store ? `<a class="project-link" href="${p.links.store}" target="_blank" rel="noopener">${ICONS.store}<span data-i18n="viewApp">Play Store</span></a>` : ""}
           ` : `<span class="project-nda" data-i18n="privateLabel">Private / NDA</span>`}
         </div>
       </div>`;

@@ -60,7 +60,7 @@ def phone(path, target_h):
     im = Image.open(path).convert("RGB")
     ratio = target_h / im.height
     im = im.resize((int(im.width * ratio), target_h), Image.LANCZOS)
-    return rounded(im, 46)
+    return rounded(im, 46, border=0)
 
 
 def paste_tilted(canvas, img, angle, center):
@@ -86,7 +86,7 @@ for key, (c1, c2) in APPS.items():
     paste_tilted(canvas, p1, 6, (W // 2 - 150, H // 2))
 
     icon = Image.open(os.path.join(SRC, f"icon-{key}.png")).convert("RGBA").resize((168, 168), Image.LANCZOS)
-    icon = rounded(icon, 40, border=3, border_col=(255, 255, 255, 120))
+    icon = rounded(icon, 40, border=0)
     ish, ipad = shadow(icon.size, 40, blur=28, alpha=130)
     canvas.alpha_composite(ish, (64 - ipad, 86 - ipad))
     canvas.alpha_composite(icon, (64, 74))
