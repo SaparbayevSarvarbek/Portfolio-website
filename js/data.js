@@ -87,6 +87,7 @@ const DATA = {
     privateLabel:{ en: "Private / NDA", uz: "Maxfiy / NDA" },
     viewCode:    { en: "GitHub",      uz: "GitHub" },
     viewApp:     { en: "Play Store",  uz: "Play Store" },
+    viewAppStore:{ en: "App Store",   uz: "App Store" },
 
     contactTitle: { en: "Let's Work Together", uz: "Birga Ishlaymiz" },
     contactSubtitle: {
@@ -196,9 +197,12 @@ const DATA = {
       },
       category: "marketplace",
       featured: true,
-      image: "assets/demo-joytop.png",
+      image: "assets/card-joytop.png",
       tags: ["Flutter", "WebSocket", "Payments", "Real-time Chat", "Clean Architecture"],
-      links: null,
+      links: {
+        playstore: "https://play.google.com/store/apps/details?id=uz.joytop.joytop_mobile",
+        appstore: "https://apps.apple.com/us/app/joytop/id6754328626",
+      },
     },
     {
       title: "4RENT — Rental Listings Platform",
@@ -208,9 +212,40 @@ const DATA = {
       },
       category: "marketplace",
       featured: true,
-      image: "assets/demo-4rent.png",
+      image: "assets/card-forrent.png",
       tags: ["Flutter", "FCM", "REST API", "WebSocket", "Firebase"],
-      links: null,
+      links: {
+        playstore: "https://play.google.com/store/apps/details?id=com.SaparvayevSarvarbek.forrent",
+        appstore: "https://apps.apple.com/us/app/bepul-e-lon/id6752257572",
+      },
+    },
+    {
+      title: "KarateFit — Coaching & Training",
+      desc: {
+        en: "App for karate coaches and athletes to manage training programs, exercises and tests. Build workout plans from a technique library, create tests from drills and track athletes' progress with reports.",
+        uz: "Karate murabbiylari va sportchilari uchun mashgʻulot dasturlari, mashqlar va testlarni boshqarish ilovasi. Texnika kutubxonasidan mashgʻulot rejalari tuzish, mashqlardan testlar yaratish va sportchilar rivojini hisobotlar bilan kuzatish.",
+      },
+      category: "utility",
+      featured: true,
+      image: "assets/card-karatefit.png",
+      tags: ["Flutter", "REST API", "Clean Architecture", "Reports"],
+      links: {
+        playstore: "https://play.google.com/store/apps/details?id=uz.ardentsoft.karatefit",
+      },
+    },
+    {
+      title: "MABC-2 — Motor Assessment",
+      desc: {
+        en: "Digital tool based on the Movement ABC-2 battery for assessing children's motor skills. Guides specialists through structured tasks, scores results and keeps assessment records organized.",
+        uz: "Bolalarning harakat koʻnikmalarini baholash uchun Movement ABC-2 metodikasiga asoslangan raqamli vosita. Mutaxassislarni tartibli topshiriqlar boʻylab yetaklaydi, natijalarni baholaydi va baholash yozuvlarini tartibda saqlaydi.",
+      },
+      category: "utility",
+      featured: false,
+      image: "assets/card-mabc2.png",
+      tags: ["Flutter", "Assessment", "Scoring", "Offline"],
+      links: {
+        playstore: "https://play.google.com/store/apps/details?id=com.ardent.mabc2",
+      },
     },
     {
       title: "Translate App",
