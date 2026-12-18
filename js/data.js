@@ -125,7 +125,7 @@ const DATA = {
   /* ---------- content collections (top level) ---------- */
   stats: [
     { value: 2, suffix: "+" },
-    { value: 5, suffix: "+" },
+    { value: 6, suffix: "+" },
     { value: 2, suffix: "" },
     { value: -1, suffix: "" }, // -1 = static "iOS & Android" card, no count-up
   ],
